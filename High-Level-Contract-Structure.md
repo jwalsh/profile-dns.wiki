@@ -1,5 +1,5 @@
 
-<contract>
+'''<contract>
 
 <contract-front>         
     <party-block>            
@@ -21,4 +21,4 @@
 </signature-block> {repeat for each party}      
 </contract-back>      
 
-</contract>
+</contract>'''
