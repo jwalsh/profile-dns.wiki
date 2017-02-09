@@ -1,4 +1,4 @@
-'''xml
+```xml
 > <contract>
 
 > <contract-front>         
@@ -21,6 +21,4 @@
 > </signature-block> {repeat for each party}      
 > </contract-back>      
 
-> </contract>
-
-end-xml'''
+> </contract>``` 
