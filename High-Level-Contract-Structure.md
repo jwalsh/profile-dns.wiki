@@ -1,4 +1,4 @@
-
+'''xml
 > <contract>
 
 > <contract-front>         
@@ -22,3 +22,5 @@
 > </contract-back>      
 
 > </contract>
+
+end-xml'''
