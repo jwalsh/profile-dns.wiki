@@ -1,4 +1,4 @@
-```xml
+```
 > <contract>
 
 > <contract-front>         
