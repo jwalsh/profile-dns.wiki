@@ -1,4 +1,4 @@
-
+**High Level Contract Structure** 
 
 # Old-School Machinable Readable Markup of Natural Language Documents
 
